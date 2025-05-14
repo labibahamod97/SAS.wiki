@@ -1,4 +1,4 @@
-Welcome to HealthDesk wiki!
+# ## Welcome to **HealthDesk** wiki!
 
 Your trusted platform for seamless doctor appointments and healthcare scheduling.
 Whether you're a patient looking for expert care or a doctor managing appointments, HealthDesk makes it simple, secure, and efficient.
